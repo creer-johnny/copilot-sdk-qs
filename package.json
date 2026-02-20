@@ -1,0 +1,12 @@
+{
+  "name": "copilot-sdk-qs",
+  "version": "0.1.0",
+  "description": "Scaffolded module created manually",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"No tests\" && exit 0"
+  },
+  "author": "creer-johnny",
+  "license": "MIT"
+}
